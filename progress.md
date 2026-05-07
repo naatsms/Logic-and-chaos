@@ -2,9 +2,9 @@
 
 ## Current Status
 
-**Phase**: Setup  
-**Active module**: None — path defined, ready to begin Module 1  
-**Last session**: Initialized repository, created learning path, CLAUDE.md, and progress tracking
+**Phase**: Module 1 — ready for learning sessions  
+**Active module**: Module 1 — Logic as the Basis of a World View (`module-01-world-view/`)  
+**Last session**: Built all four module files: description, concepts, tools, exercises
 
 ---
 
@@ -12,7 +12,7 @@
 
 | # | Module | Folder | Description | Concepts | Tools | Exercises | Learning |
 |---|--------|--------|-------------|----------|-------|-----------|----------|
-| 1 | Logic as the Basis of a World View | — | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 1 | Logic as the Basis of a World View | `module-01-world-view` | ✅ | ✅ | ✅ | ✅ | ⬜ |
 | 2 | Chaos Theory: Thinking Under Uncertainty | — | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | 3 | The Scientific Method and Measure Zero | — | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | 4 | Negation and Inversion | — | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -33,8 +33,5 @@ Legend: ⬜ not started · 🔄 in progress · ✅ complete
 
 ## Next Steps
 
-1. Create `module-01-world-view/` folder
-2. Research and write `description.md` for Module 1
-3. Extract `concepts.md` and `tools.md`
-4. Design `exercises.md`
-5. Begin Socratic learning session for Module 1
+1. Begin Socratic learning sessions for Module 1 (working through exercises together)
+2. After Module 1 learning is complete, build Module 2 (`module-02-chaos-theory/`)
